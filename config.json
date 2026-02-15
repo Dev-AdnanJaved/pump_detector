@@ -1,0 +1,26 @@
+{
+  "telegram_token": "",
+  "telegram_chat_id": "",
+
+  "top_coins_count": 50,
+  "scan_interval_seconds": 1800,
+
+  "timeframes": ["15m", "1h", "4h"],
+
+  "alert_settings": {
+    "min_score_for_alert": 60,
+    "cooldown_hours": 1,
+    "send_weak_signals": false
+  },
+
+  "risk_management": {
+    "stop_loss_percent": 5,
+    "take_profit_targets": [30, 60, 100]
+  },
+
+  "filters": {
+    "min_24h_volume_usdt": 10000000,
+    "min_price_usd": 0.00001,
+    "exclude_symbols": ["BTCUSDT", "ETHUSDT"]
+  }
+}
